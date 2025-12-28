@@ -1,6 +1,5 @@
 
-//C Derece sicaklik olcumu TMP36 
-
+//Temperature measurement in degrees Celsius (TMP36)
 int led1 =2 ;
 int led2 =3 ;
 const int tmps=A0;
@@ -39,4 +38,5 @@ void loop()
   
   Serial.println(sicaklik);  
   delay(1000);
+
 }
